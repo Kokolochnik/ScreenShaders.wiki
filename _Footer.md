@@ -1,1 +1,1 @@
-`MIT License Copyright (c) 2023 Kokolochnik`
+MIT License Copyright (c) 2023 Kokolochnik
