@@ -1,5 +1,7 @@
-NB: You just need to drag the resource pack into the plugin you are using, but for some plugins you will have to do it differently.
-
+```
+You just need to drag the resource pack into the plugin you are using,
+but for some plugins you will have to do it differently.
+```
 # CustomNameplates
 
 The fact is that `CustomNameplates` uses a shader that removes the shadow from the text. A very useful shader if you know how to use it.  
