@@ -1,15 +1,19 @@
-Let's figure out how to use it. You just need to enter the text (symbol)
-that will be displayed on the screen. Some effects will require you to color them so that they change direction (up, down, right and left)
+Let's figure out how to use it. You just need to enter the text (`symbol`) that will be displayed on the screen. Some effects will require you to color them so that they change direction (up, down, right and left)
 
-To enter a symbol with a color, just write it. Here's an example:
-#000001大  
-`title-zone:`  
-`enter: '#000001大'`  
-`exit: '#000000大'`  
-without color:
-`title-zone:`  
-`enter: '大'`  
-`exit: '大'`  
+To enter a symbol with a color, just write it. Here's an example: `#000001大`
+``` yml
+title-zone:
+enter: '#000001大' 
+exit: '#000000大' 
+```
+
+Without color:
+``` yml
+title-zone:
+enter: '大'
+exit: '大'
+```
+
 # Square
 
 The symbol used is: 税  
