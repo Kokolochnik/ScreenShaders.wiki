@@ -35,28 +35,28 @@ Color required: **no**
 
 https://github.com/Kokolochnik/ScreenShaders/assets/114332828/92986f80-9058-44dc-aa40-56db2bf64171
 
-# dithering LEFT SIDE
+# Dithering LEFT SIDE
 
 The symbol used is: 大  
 Color required: `#000000`
 
 https://github.com/Kokolochnik/ScreenShaders/assets/114332828/bb30c809-154d-4425-9626-ef2de8bbcb58
 
-# dithering RIGHT SIDE
+# Dithering RIGHT SIDE
 
 The symbol used is: 大      
 Color required: `#000001`
 
 https://github.com/Kokolochnik/ScreenShaders/assets/114332828/dfaa1254-07a4-4cd3-9f8a-873b9f75bdae
 
-# dithering UP
+# Dithering UP
 
 The symbol used is: 大      
 Color required: `#000002`
 
 https://github.com/Kokolochnik/ScreenShaders/assets/114332828/ff1eb9af-bbcd-4c16-8584-7454a4f9cba4
 
-# dithering DOWN
+# Dithering DOWN
 
 The symbol used is: 大      
 Color required: `#000003`
