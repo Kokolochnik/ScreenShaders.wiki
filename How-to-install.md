@@ -28,8 +28,7 @@ and set a symbol of a certain effect (or a symbol with a color if you are using 
 
 You just need to put the resource pack there and disable Text effects in `config.yml`.
 
-![image](https://github.com/Kokolochnik/ScreenShaders/assets/114332828/40bee651-dc3c-4d6b-a381-4b261c463145)
-
+<img src="https://github.com/Kokolochnik/ScreenShaders/assets/114332828/40bee651-dc3c-4d6b-a381-4b261c463145" width="500" height="350">
 
 
 
