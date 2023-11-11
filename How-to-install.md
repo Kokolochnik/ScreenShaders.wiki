@@ -4,8 +4,7 @@ but for some plugins you will have to do it differently.
 
 # CustomNameplates
 
-The fact is that `CustomNameplates` uses a shader that removes the shadow from the text. A very useful shader if you know how to use it.  
-To do this, you need to go to the `config.yml` of the plugin and set the `extract-shader` parameter to `false`
+The fact is that `CustomNameplates` uses a shader that removes the shadow from the text. A very useful shader if you know how to use it. To do this, you need to go to the `config.yml` of the plugin and set the `extract-shader` parameter to `false`
 
 ![image](https://github.com/Kokolochnik/ScreenShaders/assets/114332828/a9fffe9d-ab45-43eb-b64b-8eb7e03361c8)
 
