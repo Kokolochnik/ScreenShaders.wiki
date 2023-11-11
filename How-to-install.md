@@ -1,6 +1,5 @@
 
-You just need to drag the resource pack into the plugin you are using,  
-but for some plugins you will have to do it differently.
+You just need to drag the resource pack into the plugin you are using,but for some plugins you will have to do it differently.
 
 # CustomNameplates
 
