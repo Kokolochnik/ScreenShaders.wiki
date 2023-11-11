@@ -27,6 +27,12 @@ final result:
 
 ![gif](https://media.giphy.com/media/XYVQcgyAioLlUIDsZr/giphy.gif)
 
+# ItemsAdder
+
+You just need to put the resource pack there and disable Text effects in config.yml
+
+![image](https://github.com/Kokolochnik/ScreenShaders/assets/114332828/40bee651-dc3c-4d6b-a381-4b261c463145)
+
 
 
 
