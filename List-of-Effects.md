@@ -16,7 +16,7 @@ exit: '大'
 
 # Square
 
-The symbol used is: 税  
+The symbol used is: 税   
 Color required: **no**
 
 https://github.com/Kokolochnik/ScreenShaders/assets/114332828/a9f214a5-3ca4-42f1-9e20-59e9c6bcdfce
@@ -30,7 +30,7 @@ https://github.com/Kokolochnik/ScreenShaders/assets/114332828/33df7485-f111-4668
 
 # Anime running
 
-The symbol used is: 羊  
+The symbol used is: 羊    
 Color required: **no**
 
 https://github.com/Kokolochnik/ScreenShaders/assets/114332828/92986f80-9058-44dc-aa40-56db2bf64171
@@ -38,28 +38,28 @@ https://github.com/Kokolochnik/ScreenShaders/assets/114332828/92986f80-9058-44dc
 # dithering LEFT SIDE
 
 The symbol used is: 大  
-Color required: **YES!** its #000000
+Color required: `#000000`
 
 https://github.com/Kokolochnik/ScreenShaders/assets/114332828/bb30c809-154d-4425-9626-ef2de8bbcb58
 
 # dithering RIGHT SIDE
 
-The symbol used is: 大  
-Color required: **YES!** its #000001
+The symbol used is: 大      
+Color required: `#000001`
 
 https://github.com/Kokolochnik/ScreenShaders/assets/114332828/dfaa1254-07a4-4cd3-9f8a-873b9f75bdae
 
 # dithering UP
 
-The symbol used is: 大  
-Color required: **YES!** its #000002
+The symbol used is: 大      
+Color required: `#000002`
 
 https://github.com/Kokolochnik/ScreenShaders/assets/114332828/ff1eb9af-bbcd-4c16-8584-7454a4f9cba4
 
 # dithering DOWN
 
-The symbol used is: 大  
-Color required: **YES!** its #000003
+The symbol used is: 大      
+Color required: `#000003`
 
 https://github.com/Kokolochnik/ScreenShaders/assets/114332828/85fb1063-e366-462d-856b-e0f6cc66db7c
 
