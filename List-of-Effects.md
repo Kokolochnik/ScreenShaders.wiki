@@ -63,6 +63,29 @@ Color required: `#000003`
 
 https://github.com/Kokolochnik/ScreenShaders/assets/114332828/85fb1063-e366-462d-856b-e0f6cc66db7c
 
+# circle
+
+The symbol used is: 好      
+Color required: **no**
+
+https://github.com/Kokolochnik/ScreenShaders/assets/114332828/601af2f0-b808-4bd3-819a-e8c7217a10d7
+
+# ink on screen
+
+The symbol used is: 典      
+Color required: **no**
+
+https://github.com/Kokolochnik/ScreenShaders/assets/114332828/6754e912-24e6-4640-ad43-821882a93626
+
+# Loading
+
+The symbol used is: 词      
+Color required: **no**
+
+https://github.com/Kokolochnik/ScreenShaders/assets/114332828/e9c8129a-d8e6-4675-9b0a-6e4126d3b7a8
+
+
+
 
 
 
